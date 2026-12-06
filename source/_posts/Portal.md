@@ -17,6 +17,8 @@ Mail：[mail.ygking.top](https://mail.ygking.top/)
 
 New Api：[ai.ygking.top](https://ai.ygking.top/) 
 
+Proxy：[proxy.ygking.top](https://proxy.ygking.top/)
+
 Timer：[time.ygking.top](https://time.ygking.top/)  
 
 For you：[say.ygking.top](http://say.ygking.top/)  
@@ -29,8 +31,6 @@ PCL2：[PCL Download](https://ygking.top/pcl/)
 ## Cloudflare Proxy
 
 Nekro Endpoint：[edge.ygking.top](https://edge.ygking.top/)  
-
-Any Proxy：[vpn.ygking.top](https://vpn.ygking.top/)  
 
 ---
 
