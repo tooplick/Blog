@@ -12,31 +12,33 @@ copyright_url: https://ygking.top/Portal/
 
 ## Blog
 
-Home：[ygking.top](https://ygking.top/)
+Home: [ygking.top](https://ygking.top/)
 
 ## Public Website
 
-New Api：[ai.ygking.top](https://ai.ygking.top/)  
+New Api: [ai.ygking.top](https://ai.ygking.top/)  
 
-Proxy：[proxy.ygking.top](https://proxy.ygking.top/)  
+Proxy: [proxy.ygking.top](https://proxy.ygking.top/)  
 
 ## My Assets
 
-Mail：[mail.ygking.top](https://mail.ygking.top/)  
+Mail: [mail.ygking.top](https://mail.ygking.top/)  
 
-Cloud Drive：[pan.ygking.top](https://pan.ygking.top/)  
+Cloud Drive: [pan.ygking.top](https://pan.ygking.top/)  
 
 ## PCL2 Download
 
-PCL2：[PCL Download](https://ygking.top/pcl/)  
+PCL2: [PCL Download](https://ygking.top/pcl/)  
 
 ## Cloudflare Proxy
 
-Nekro Endpoint：[edge.ygking.top](https://edge.ygking.top/)  
+worker Proxy: [vpn.ygking.top](https://vpn.ygking.top/)
+
+Nekro Endpoint: [edge.ygking.top](https://edge.ygking.top/)  
 
 ## Gift
 
-Timer：[time.ygking.top](https://time.ygking.top/)  
+Timer: [time.ygking.top](https://time.ygking.top/)  
 
 For You: [say.ygking.top](http://say.ygking.top/)  
 
@@ -44,6 +46,6 @@ For You: [say.ygking.top](http://say.ygking.top/)
 
 ## Github
 
-Home：[tooplick](https://github.com/tooplick)  
+Home: [tooplick](https://github.com/tooplick)  
 
 ---
