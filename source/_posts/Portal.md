@@ -38,7 +38,7 @@ Nekro Endpoint：[edge.ygking.top](https://edge.ygking.top/)
 
 Timer：[time.ygking.top](https://time.ygking.top/)  
 
-For You:[say.ygking.top](http://say.ygking.top/)  
+For You: [say.ygking.top](http://say.ygking.top/)  
 
 ---
 
