@@ -15,9 +15,9 @@ Home：[YGKing.top](https://ygking.top/)
 
 Mail：[mail.ygking.top](https://mail.ygking.top/)  
 
-New Api：[ai.ygking.top](https://ai.ygking.top/) 
+New Api：[ai.ygking.top](https://ai.ygking.top/)  
 
-Proxy：[proxy.ygking.top](https://proxy.ygking.top/)
+Proxy：[proxy.ygking.top](https://proxy.ygking.top/)  
 
 Timer：[time.ygking.top](https://time.ygking.top/)  
 
