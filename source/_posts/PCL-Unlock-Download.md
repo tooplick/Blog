@@ -23,7 +23,7 @@ PCL2（Plain Craft Launcher 2）是一款广受欢迎的 Minecraft 启动器。
 1. **保留新版，用补丁工具解除限制**
 2. **换回 v2.14.0.0 及更早的历史版本**
 
-本站已经整理了官方历史版本的[下载页](https://ygking.top/pcl/)（共 7 个版本 + 补丁工具），两种方法用到的文件都可以在那里找到。
+本站已经整理了官方历史版本的[下载页](https://ygking.top/pcl/)（共 6 个版本 + 补丁工具），两种方法用到的文件都可以在那里找到。
 
 ## 方法一：使用补丁工具解除
 
@@ -31,12 +31,13 @@ PCL2（Plain Craft Launcher 2）是一款广受欢迎的 Minecraft 启动器。
 
 ### 1. 下载补丁工具
 
-获取网址：[https://ygking.top/pcl/](https://ygking.top/pcl/)
+最新版本下载（Github）
+- [PCL-Download-Patch.exe](https://github.com/tooplick/pcl2/releases/latest/download/PCL-Download-Patch.zip)  
 
-也可以使用下面的直链（经 gh-proxy.org 加速）：
+最新版本下载（gh-proxy.org加速）
+- [PCL-Download-Patch.zip](https://gh-proxy.org/https://github.com/tooplick/pcl2/releases/latest/download/PCL-Download-Patch.zip)  
 
-- [PCL Download Patch.exe](https://gh-proxy.org/https://raw.githubusercontent.com/tooplick/pcl2/main/PCL%20Download%20Patch.exe)（加速下载）
-- [源码仓库](https://github.com/tooplick/pcl2)
+补丁工具当前已适配 PCL **v2.99.0.0 ~ v2.99.1.1**，PCL 发布新版本后会持续跟进适配。
 
 ### 2. 准备官方 PCL
 
@@ -51,8 +52,9 @@ PCL2（Plain Craft Launcher 2）是一款广受欢迎的 Minecraft 启动器。
 
 ### 3. 打补丁
 
-1. 双击运行 `PCL Download Patch.exe`
-2. 把 PCL 的 exe 拖进工具窗口（或点击中央卡片选择文件）
+1. 解压下载到的 zip，得到 `PCL Download Patch.exe`
+2. 双击运行
+3. 把 PCL 的 exe 拖进工具窗口（或点击中央卡片选择文件）
 
 提示成功后，用这个 exe 正常启动 PCL，下载功能就恢复了。
 
@@ -66,8 +68,8 @@ PCL2（Plain Craft Launcher 2）是一款广受欢迎的 Minecraft 启动器。
 
 操作很简单：
 
-1. 打开本站[下载页](https://ygking.top/pcl/)
-2. 推荐选择 **v2.14.0.0**（这是是最后一个无限制的版本）
+1. 打开本站[下载页](./pcl/)
+2. 推荐选择 **v2.14.0.0**（这是最后一个无限制的版本）
 3. 下载后直接双击运行即可
 
 > Tips:
