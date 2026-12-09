@@ -23,7 +23,7 @@ PCL2（Plain Craft Launcher 2）是一款广受欢迎的 Minecraft 启动器。
 1. **保留新版，用补丁工具解除限制**
 2. **换回 v2.14.0.0 及更早的历史版本**
 
-本站已经整理了官方历史版本的[下载页](https://ygking.top/pcl/)（共 6 个版本 + 补丁工具），两种方法用到的文件都可以在那里找到。
+本站已经整理了官方历史版本的[下载页](https://ygking.top/pcl/)（共 6 个版本 + 补丁工具），两种方法用到的文件都可以在那里找
 
 ## 方法一：使用补丁工具解除
 
@@ -46,11 +46,6 @@ gh-proxy加速：
 补丁作用于**官方原版 exe**，版本 v2.99.0.0 及以上：
 
 - 已经在用新版 PCL 的，直接用它现有的 exe 即可
-- 还没有的也可以选择到[下载页](https://ygking.top/pcl/)下载
-
-> Tips:
->
-> 下载页的所有安装包均取自 PCL 官方仓库的历史提交，原样存档、未做任何修改
 
 ### 3. 打补丁
 
@@ -75,7 +70,6 @@ gh-proxy加速：
 3. 下载后直接双击运行即可
 
 > Tips:
->
 > 旧版本首次打开需要断网并关闭自动更新。否则可能被自动更新到 v2.99.0.0+，下载限制会随之回来。
 
 
@@ -88,5 +82,5 @@ PCL 的复制与分发遵循《PCL 分发有限许可》，补丁后的 exe 自�
 - PCL2 下载页：[https://ygking.top/pcl](https://ygking.top/pcl/)
 - 补丁工具源码：[https://github.com/tooplick/pcl2](https://github.com/tooplick/pcl2)
 - PCL 官方仓库：[https://github.com/Meloong-Git/PCL](https://github.com/Meloong-Git/PCL)
-- 《PCL 分发有限许可》：[https://github.com/Meloong-Git/PCL/blob/main/LICENCE](https://github.com/Meloong-Git/PCL/blob/main/LICENCE)
+- PCL 分发有限许可：[https://github.com/Meloong-Git/PCL/blob/main/LICENCE](https://github.com/Meloong-Git/PCL/blob/main/LICENCE)
 
