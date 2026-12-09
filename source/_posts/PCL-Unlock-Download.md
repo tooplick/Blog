@@ -32,7 +32,7 @@ PCL2（Plain Craft Launcher 2）是一款广受欢迎的 Minecraft 启动器。
 ### 1. 下载补丁工具
 
 最新版本下载（Github）
-- [PCL-Download-Patch.exe](https://github.com/tooplick/pcl2/releases/latest/download/PCL-Download-Patch.zip)  
+- [PCL-Download-Patch.zip](https://github.com/tooplick/pcl2/releases/latest/download/PCL-Download-Patch.zip)  
 
 最新版本下载（gh-proxy.org加速）
 - [PCL-Download-Patch.zip](https://gh-proxy.org/https://github.com/tooplick/pcl2/releases/latest/download/PCL-Download-Patch.zip)  
@@ -68,7 +68,7 @@ PCL2（Plain Craft Launcher 2）是一款广受欢迎的 Minecraft 启动器。
 
 操作很简单：
 
-1. 打开本站[下载页](./pcl/)
+1. 打开本站[下载页](https://ygking.top/pcl/)
 2. 推荐选择 **v2.14.0.0**（这是最后一个无限制的版本）
 3. 下载后直接双击运行即可
 
