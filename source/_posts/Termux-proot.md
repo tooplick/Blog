@@ -49,8 +49,6 @@ proot-distro login debian
 
 ```bash
 apt update
-apt full-upgrade -y
-apt install -y ca-certificates curl wget git vim nano sudo tzdata
 ```
 
 验证系统：
